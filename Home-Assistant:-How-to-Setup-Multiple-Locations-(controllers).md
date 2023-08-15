@@ -21,3 +21,7 @@ To work around this limitation, you must:
 ... more coming...
 
 
+## References:
+See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
+
+
