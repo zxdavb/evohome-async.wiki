@@ -10,7 +10,7 @@ If you have multiple **evohome** controllers (either via multiple accounts, or m
 evohome:
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
-  location_idx: 0
+  location_idx: 3
 ```
 
 To work around this limitation, you must:
@@ -94,7 +94,14 @@ STORAGE_KEY = DOMAIN
 ```
 
 ### Step 3: Finally, add the new custom integration to HA via **configuration.yaml**:
+
+
 ```yaml
+evohome:
+  username: !secret TCC_USERNAME
+  password: !secret TCC_PASSWORD
+  location_idx: 0
+
 evohome_1:
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
@@ -103,5 +110,6 @@ evohome_1:
 
 ## References:
 See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
+See: https://community.home-assistant.io/t/official-honeywell-evohome-round-thermostat-integration-eu-only/59733/627
 
 
