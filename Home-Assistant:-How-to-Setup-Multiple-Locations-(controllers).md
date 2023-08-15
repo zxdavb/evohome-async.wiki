@@ -59,9 +59,39 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  
 Make the necessary changes to get the integration working as a custom component:
  - `cd ~/config/custom_components/evohome_1`
+
  - `sed -i '/domain/ s/evohome/evohome_1/' manifest.json`
+ - `sed -i '/}/i \ \ "version": "0.0.1"' manifest.json`
 
+ - `sed -i '/DOMAIN/ s/evohome/evohome_1/' const.py`
+ - `sed -i '/client_v2 =/i \ \ \ \ await asyncio.sleep(5)' __init__.py`
 
+You can check the above via (notice how they beginning of each line):
+ - `cat manifest.json`
+```python
+{
+  "domain": "evohome_1",
+  "name": "Honeywell Total Connect Comfort (Europe)",
+  "codeowners": ["@zxdavb"],
+  "documentation": "https://www.home-assistant.io/integrations/evohome",
+  "iot_class": "cloud_polling",
+  "loggers": ["evohomeasync", "evohomeasync2"],
+  "requirements": ["evohome-async==0.3.15"]
+  "version": "0.0.1"
+}
+```
+
+ - `cat const.py | grep 'DOMAIN'`
+```python
+DOMAIN = "evohome_1"
+STORAGE_KEY = DOMAIN
+```
+
+ - `cat __init__.py | grep 'client_v2 =' -B1`
+```python
+    await asyncio.sleep(5)
+    client_v2 = evohomeasync2.EvohomeClient(
+```
 
 ## References:
 See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
