@@ -93,8 +93,11 @@ STORAGE_KEY = DOMAIN
     client_v2 = evohomeasync2.EvohomeClient(
 ```
 
-### Step 3: Finally, add the new custom integration to HA via **configuration.yaml**:
+### Step 3: Finally, add the new custom integration
 
+Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (but could), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication. 
+
+Add the following to HA via **configuration.yaml**:
 
 ```yaml
 evohome:
@@ -103,8 +106,8 @@ evohome:
   location_idx: 0
 
 evohome_1:
-  username: !secret TCC_USERNAME
-  password: !secret TCC_PASSWORD
+  username: !secret TCC_USERNAME_1
+  password: !secret TCC_PASSWORD_1
   location_idx: 1
 ```
 
