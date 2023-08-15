@@ -8,8 +8,8 @@ If you have multiple **evohome** controllers (either via multiple accounts, or m
 ```yaml
 # Example configuration.yaml entry
 evohome:
-  username: !secret tcc_username
-  password: !secret tcc_password
+  username: !secret TCC_USERNAME
+  password: !secret TCC_PASSWORD
   location_idx: 3
 ```
 
