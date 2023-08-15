@@ -18,7 +18,7 @@ evohome:
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
 
-#### Step 0: Prerequisites before you start...
+#### Step 0: Prerequisites...
 
 Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running. You may want to upgrade to the latest version.
 
@@ -42,13 +42,17 @@ If you do have any such folders, you should remove them:
  - `cd ~/config/custom_components`
  - `rm -rf evohome*`
 
-#### Step 2: Then...
+#### Step 2: Then copy across the relevant HA files...
 
 Copy the integration folder (you can repeat this with evohome_2, etc.):
  - `cd ~/config/custom_components`
  - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
  - `cd core`
  - `git sparse-checkout add homeassistant/components/evohome`
+
+The above will require approx. 200 MB of disk space.
+
+#### Step 2: Create the custom component...
 
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
  - `cd ~/config/custom_components/core`
@@ -60,6 +64,8 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
  
+#### Step 3: Then make the necessary changes...
+
 Make the necessary changes to get the integration working as a custom component:
  - `cd ~/config/custom_components/evohome_1`
 
@@ -96,7 +102,7 @@ STORAGE_KEY = DOMAIN
     client_v2 = evohomeasync2.EvohomeClient(
 ```
 
-#### Step 3: Finally, add the new custom integration
+#### Step 5: Finally, add the new custom integration
 
 Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (but could), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication. 
 
