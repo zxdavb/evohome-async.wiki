@@ -16,9 +16,32 @@ evohome:
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
 
-### Step 1:
+### Step 0: Prerequisites...
 
-... more coming...
+Have HA up and running with a terminal (SSH) installed. 
+
+Have the **evohome** integration setup/working OK, with a set `location_idx: 0` and a default `scan_interval:`.
+
+Write down what version of HA you're running. You may want to upgrade to the latest version.
+
+### Step 1: Start with a clean setup...
+
+Go to the terminal, and change to the config directory, then:
+ - mkdir -p custom_components
+ - cd custom_components
+
+Ensure that there are no other **evohome** custom integrations left over from before:
+ - ls evohome*
+
+If you do have any such folders, you should remove them:
+ - rm -rf evohome*
+
+### Step 2: Then...
+
+Copy the integration folder (you can repeat this with evohome_2, etc.):
+ - https://github.com/home-assistant/core/tree/2023.8.2/homeassistant/components/evohome -P evohome_1
+
+
 
 
 ## References:
