@@ -13,10 +13,12 @@ evohome:
   location_idx: 3
 ```
 
+## How to Setup a Secondary evohome Integration
+
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
 
-### Step 0: Prerequisites before you start...
+#### Step 0: Prerequisites before you start...
 
 Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running. You may want to upgrade to the latest version.
 
@@ -25,7 +27,7 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 > I recommend you create a secondary account on the TCC website, and give it access to your other location. This is to minimise your chances of exceeding the rate limits for authentication at the TCC website via the `Grant Access` button.
 
 
-### Step 1: Start with a clean setup...
+#### Step 1: Start with a clean setup...
 
 Go to the terminal, and change to the config directory, then:
  - `cd ~/config`
@@ -40,7 +42,7 @@ If you do have any such folders, you should remove them:
  - `cd ~/config/custom_components`
  - `rm -rf evohome*`
 
-### Step 2: Then...
+#### Step 2: Then...
 
 Copy the integration folder (you can repeat this with evohome_2, etc.):
  - `cd ~/config/custom_components`
@@ -94,7 +96,7 @@ STORAGE_KEY = DOMAIN
     client_v2 = evohomeasync2.EvohomeClient(
 ```
 
-### Step 3: Finally, add the new custom integration
+#### Step 3: Finally, add the new custom integration
 
 Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (but could), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication. 
 
@@ -111,6 +113,18 @@ evohome_1:
   password: !secret TCC_PASSWORD_1
   location_idx: 1
 ```
+
+## How to Grant Access to the TCC Location
+
+#### Create another TCC account
+ - go to: https://international.mytotalconnectcomfort.com/Account/Register
+ - follow any remaining instructions
+
+#### Grant access to your Location
+ - log onto the TCC website: https://international.mytotalconnectcomfort.com/Account/Login
+ - click **Account**, then **Grant User Access**
+ - enter the secondary email address you created, above, and select your secondary location, and click on **Submit**
+ - follow any remaining instructions
 
 ## References:
 See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
