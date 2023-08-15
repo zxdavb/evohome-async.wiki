@@ -10,7 +10,7 @@ If you have multiple **evohome** controllers (either via multiple accounts, or m
 evohome:
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
-  location_idx: 3
+  location_idx: 0
 ```
 
 To work around this limitation, you must:
@@ -68,7 +68,7 @@ Make the necessary changes to get the integration working as a custom component:
 
 You can check the above via (notice how they beginning of each line):
  - `cat manifest.json`
-```python
+```json
 {
   "domain": "evohome_1",
   "name": "Honeywell Total Connect Comfort (Europe)",
@@ -91,6 +91,14 @@ STORAGE_KEY = DOMAIN
 ```python
     await asyncio.sleep(5)
     client_v2 = evohomeasync2.EvohomeClient(
+```
+
+### Step 3: Finally, add the new custom integration to HA via **configuration.yaml**:
+```yaml
+evohome_1:
+  username: !secret TCC_USERNAME
+  password: !secret TCC_PASSWORD
+  location_idx: 1
 ```
 
 ## References:
