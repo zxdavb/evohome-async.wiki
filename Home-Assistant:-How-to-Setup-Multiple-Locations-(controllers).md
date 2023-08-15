@@ -46,12 +46,15 @@ Copy the integration folder (you can repeat this with evohome_2, etc.):
  - `cd core`
  - `git sparse-checkout add homeassistant/components/evohome`
 
-Now you can checkout the specific version you need:
- - `cd custom_components/core`
+Now (and whenever you upgrade HA) you can checkout the specific version you need:
+ - `cd ~/config/custom_components/core`
  - `git fetch --all`
  - `git checkout 2023.8.2`
 
-... and copy it accross
+... and copy it across to the custom components folder:
+ - `cd ~/config/custom_components`
+ - `rm -rf evohome_1`
+ - `cp -r core/homeassistant/components/evohome evohome_1`
  
 
 
