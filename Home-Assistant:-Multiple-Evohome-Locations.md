@@ -110,7 +110,7 @@ STORAGE_KEY = DOMAIN
 ```
 
 
-#### Step 6: Finally, add the new custom integration
+#### Step 6: Finally, enable the new integration
 
 Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (but could), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication. 
 
