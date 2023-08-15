@@ -74,9 +74,9 @@ Make the necessary changes to get the integration working as a custom component:
  - `cd ~/config/custom_components/evohome_1`
  - `sed -i '/domain/ s/evohome/evohome_1/' manifest.json`
  - `sed -i '/}/i \ \ "version": "0.0.1"' manifest.json`
+ - `sed -i '/DOMAIN/ s/evohome/evohome_1/' const.py`
 
 ... it is not clear if this is required to avoid exceeding API rate limits, but some have had success with it:
- - `sed -i '/DOMAIN/ s/evohome/evohome_1/' const.py`
  - `sed -i '/client_v2 =/i \ \ \ \ await asyncio.sleep(5)' __init__.py`
 
 
