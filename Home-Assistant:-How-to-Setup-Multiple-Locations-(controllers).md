@@ -27,21 +27,32 @@ Write down what version of HA you're running. You may want to upgrade to the lat
 ### Step 1: Start with a clean setup...
 
 Go to the terminal, and change to the config directory, then:
- - mkdir -p custom_components
- - cd custom_components
+ - `mkdir -p custom_components`
+ - `cd custom_components`
 
 Ensure that there are no other **evohome** custom integrations left over from before:
- - ls evohome*
+ - `ls evohome*`
 
 If you do have any such folders, you should remove them:
- - rm -rf evohome*
+ - `rm -rf evohome*`
 
 ### Step 2: Then...
 
+Set this variable to the version of HA you're using:
+ - `VER=2023.8.2`
+
 Copy the integration folder (you can repeat this with evohome_2, etc.):
- - https://github.com/home-assistant/core/tree/2023.8.2/homeassistant/components/evohome -P evohome_1
+ - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
+ - `cd core`
+ - `git sparse-checkout add homeassistant/components/evohome`
 
+Now you can checkout the specific version you need:
+ - `cd custom_components/core`
+ - `git fetch --all`
+ - `git checkout 2023.8.2`
 
+... and copy it accross
+ 
 
 
 ## References:
