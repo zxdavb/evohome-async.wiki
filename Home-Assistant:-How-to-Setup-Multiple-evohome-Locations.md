@@ -42,6 +42,7 @@ If you do have any such folders, you should remove them:
  - `cd ~/config/custom_components`
  - `rm -rf evohome*`
 
+
 #### Step 2: Then copy across the relevant HA files...
 
 Copy the integration folder (you can repeat this with evohome_2, etc.):
@@ -52,7 +53,8 @@ Copy the integration folder (you can repeat this with evohome_2, etc.):
 
 The above will require approx. 200 MB of disk space.
 
-#### Step 2: Create the custom component...
+
+#### Step 3: Create the custom component...
 
 > In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**).
 
@@ -65,8 +67,9 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  - `cd ~/config/custom_components`
  - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
- 
-#### Step 3: Then make the necessary changes...
+
+
+#### Step 4: Then make the necessary changes...
 
 Make the necessary changes to get the integration working as a custom component:
  - `cd ~/config/custom_components/evohome_1`
@@ -76,6 +79,9 @@ Make the necessary changes to get the integration working as a custom component:
 
  - `sed -i '/DOMAIN/ s/evohome/evohome_1/' const.py`
  - `sed -i '/client_v2 =/i \ \ \ \ await asyncio.sleep(5)' __init__.py`
+
+
+#### Step 5: Then check those changes...
 
 You can check the above via (notice how they beginning of each line):
  - `cat manifest.json`
@@ -104,7 +110,8 @@ STORAGE_KEY = DOMAIN
     client_v2 = evohomeasync2.EvohomeClient(
 ```
 
-#### Step 5: Finally, add the new custom integration
+
+#### Step 6: Finally, add the new custom integration
 
 Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (but could), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication. 
 
