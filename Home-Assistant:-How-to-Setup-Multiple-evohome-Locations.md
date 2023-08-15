@@ -116,7 +116,7 @@ evohome_1:
 
 ## How to Grant Access to the TCC Location
 
-#### Create another TCC account
+#### Create a secondary TCC account
  - go to: https://international.mytotalconnectcomfort.com/Account/Register
  - follow any remaining instructions
 
@@ -127,7 +127,7 @@ evohome_1:
  - follow any remaining instructions
 
 ## References:
-See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
-See: https://community.home-assistant.io/t/official-honeywell-evohome-round-thermostat-integration-eu-only/59733/627
+ - See: https://community.home-assistant.io/t/workaround-evohome-multiple-concurrent-locations
+ - See: https://community.home-assistant.io/t/official-honeywell-evohome-round-thermostat-integration-eu-only/59733/627
 
 
