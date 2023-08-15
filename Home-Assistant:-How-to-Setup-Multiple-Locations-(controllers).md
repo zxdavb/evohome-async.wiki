@@ -57,6 +57,10 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
  
+Make the necessary changes to get the integration working as a custom component:
+ - `cd ~/config/custom_components/evohome_1`
+ - `sed -i '/domain/ s/evohome/evohome_1/' manifest.json`
+
 
 
 ## References:
