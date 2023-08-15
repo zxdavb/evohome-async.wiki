@@ -16,13 +16,14 @@ evohome:
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
 
-### Step 0: Prerequisites...
+### Step 0: Prerequisites before you start...
 
-Have HA up and running with a terminal (SSH) installed. 
+Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running. You may want to upgrade to the latest version.
 
 Have the **evohome** integration setup/working OK, with a set `location_idx: 0` and a default `scan_interval:`.
 
-Write down what version of HA you're running. You may want to upgrade to the latest version.
+> I recommend you create a secondary account on the TCC website, and give it access to your other location. This is to minimise your chances of exceeding the rate limits for authentication at the TCC website via the `Grant Access` button.
+
 
 ### Step 1: Start with a clean setup...
 
