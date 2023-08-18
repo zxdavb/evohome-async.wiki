@@ -45,6 +45,8 @@ Ensure that there are no other **evohome** custom integrations left over from be
 ... if you do have any such folders, you should remove them:
  - `rm -rf evohome*`
 
+> Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
+
 
 #### Step 2: Then copy across the relevant HA files...
 
