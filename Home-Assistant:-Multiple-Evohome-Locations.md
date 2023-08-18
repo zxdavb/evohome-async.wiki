@@ -29,10 +29,14 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 
 #### Step 1: Start with a clean setup...
 
+The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. It is important to start afresh each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
+
 Go to the terminal, and change to the config directory, then:
  - `cd ~/config`
  - `mkdir -p custom_components`
  - `cd custom_components`
+
+The above will create the `custom_components` folder if required, and not complain it it already exists.
 
 Ensure that there are no other **evohome** custom integrations left over from before:
  - `cd ~/config/custom_components`
