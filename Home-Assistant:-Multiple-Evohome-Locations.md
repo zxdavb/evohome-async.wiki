@@ -32,14 +32,14 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. It is important to start afresh each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
 
 Go to the terminal, and change to the config directory, then:
- - `cd ~/config`
+ - `cd /config`
  - `mkdir -p custom_components`
  - `cd custom_components`
 
 The above will create the `custom_components` folder if required, and not complain it it already exists.
 
 Ensure that there are no other **evohome** custom integrations left over from before:
- - `cd ~/config/custom_components`
+ - `cd /config/custom_components`
  - `ls evohome*`
 
 ... if you do have any such folders, you should remove them:
@@ -51,25 +51,24 @@ Ensure that there are no other **evohome** custom integrations left over from be
 #### Step 2: Then copy across the relevant HA files...
 
 Copy the integration folder (you can repeat this with evohome_2, etc.):
- - `cd ~/config/custom_components`
+ - `cd /config/custom_components`
  - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
  - `cd core`
  - `git sparse-checkout add homeassistant/components/evohome`
 
 The above will require approx. 200 MB of disk space.
 
-
 #### Step 3: Create the custom component...
 
 > In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**).
 
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
- - `cd ~/config/custom_components/core`
+ - `cd /config/custom_components/core`
  - `git fetch --all`
  - `git checkout 2023.8.2`
 
 ... and copy it across to the custom components folder:
- - `cd ~/config/custom_components`
+ - `cd /config/custom_components`
  - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
 
@@ -77,7 +76,7 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
 #### Step 4: Then make the necessary changes...
 
 Make the necessary changes to get the integration working as a custom component:
- - `cd ~/config/custom_components/evohome_1`
+ - `cd /config/custom_components/evohome_1`
  - `sed -i '/domain/ s/evohome/evohome_1/' manifest.json`
  - `sed -i '/"$/i \ \ "version": "0.0.1",' manifest.json`
  - `sed -i '/DOMAIN/ s/evohome/evohome_1/' const.py`
