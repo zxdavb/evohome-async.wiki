@@ -40,7 +40,7 @@ The above will create the `custom_components` folder if required, and not compla
 
 Ensure that there are no other **evohome** custom integrations left over from before:
  - `cd /config/custom_components`
- - `ls | grep evo*`
+ - `ls -al | grep evo*`
 
 ... if you do have any such folders, you should remove them (they contain only code, not data):
  - `rm -rf evohome_*`
