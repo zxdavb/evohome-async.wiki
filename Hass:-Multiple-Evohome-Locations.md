@@ -50,7 +50,9 @@ Ensure that there are no other **evohome** custom integrations left over from be
 
 #### Step 2: Then copy across the relevant HA files...
 
-Copy the integration folder (only need to do this once):
+> You only need to do this step the one time.
+
+Copy the integration folder:
  - `cd /config/custom_components`
  - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
  - `cd core`
