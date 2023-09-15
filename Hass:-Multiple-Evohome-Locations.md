@@ -42,7 +42,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
  - `cd /config/custom_components`
  - `ls | grep evo*`
 
-... if you do have any such folders, you should remove them:
+... if you do have any such folders, you should remove them (they contain only code, not data):
  - `rm -rf evohome*`
 
 > Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
