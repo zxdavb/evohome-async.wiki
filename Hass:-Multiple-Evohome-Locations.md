@@ -43,7 +43,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
  - `ls | grep evo*`
 
 ... if you do have any such folders, you should remove them (they contain only code, not data):
- - `rm -rf evohome*`
+ - `rm -rf evohome_*`
 
 > Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
 
