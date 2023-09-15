@@ -50,7 +50,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
 
 #### Step 2: Then copy across the relevant HA files...
 
-Copy the integration folder (you can repeat this with evohome_2, etc.):
+Copy the integration folder (only need to do this once):
  - `cd /config/custom_components`
  - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
  - `cd core`
@@ -67,7 +67,7 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  - `git fetch --all`
  - `git checkout 2023.8.2`
 
-... and copy it across to the custom components folder:
+... and copy it across to the custom components folder (you can repeat this with evohome_2, etc.):
  - `cd /config/custom_components`
  - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
