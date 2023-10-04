@@ -23,3 +23,7 @@ cat ~/.homeassistant/home-assistant.log | grep evohome
 2023-09-15 15:36:13.723 DEBUG (MainThread) [homeassistant.components.evohome.climate] Adding: RadiatorZone (HeatingZone), id=3432579, name=Bathroom
 2023-09-15 15:36:14.129 DEBUG (MainThread) [homeassistant.components.evohome] Schedule['Front Room'] = {'DailySchedules': [{'DayOfWeek': 0...
 ```
+
+Of particular use will be the lines with `Config =`, `Temperatures =` (is optional), and `Status =`.
+
+> Beware that you may want to redact some of the JSON - it may include your home address.
