@@ -6,6 +6,8 @@ logger:
   default: info  # turn off debug messages, generally...
   logs:
     homeassistant.components.evohome: debug
+    homeassistant.components.evohome.climate: debug
+    homeassistant.components.evohome.water_heater: debug
 ```
 
 When you restart HA with the above logging, you can then search the log file as follows:
@@ -26,4 +28,4 @@ cat ~/.homeassistant/home-assistant.log | grep evohome
 
 Of particular use will be the lines with `Config =`, `Temperatures =` (is optional), and `Status =`.
 
-> Beware that you may want to redact some of the JSON - it may include your home address.
+> TIP: the JSON does not include personally identifiable information, other than zone ID numbers and your time zone.
