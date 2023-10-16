@@ -13,6 +13,8 @@ evohome:
   location_idx: 3
 ```
 
+> NOTE: The high precision feature (temps measured to 0.01 C rather than 0.5 C) only works for `location_idx` 0.
+
 ## How to Setup a Secondary evohome Integration
 
 To work around this limitation, you must:
