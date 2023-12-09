@@ -1,8 +1,8 @@
 Home Assistant's (HA) integration for **Honeywell/Resideo Total Connection Comfort (EU)**, [evohome](https://www.home-assistant.io/integrations/evohome/), was written for systems with only a single Temperature Control System (TCS). 
 
-This wiki item describes a means to have multiple TCC TCSs (evohome systems) per HA instance. The instructions are intended for **evohome** systems, but should work with any TCC system available via the [Honeywell/Resideo TCC](https://international.mytotalconnectcomfort.com/Account/Login) website.
+> _**NOTE:** This document is currently a WIP... It may become out of date, as HA is developed over time. Please submit an issue if these instruction no longer work for you._
 
-> NOTE: This document is currently a WIP... It may become out of date, as HA is developed over time. Please submit an issue if these instruction no longer work for you.
+This wiki item describes a means to have multiple TCC TCSs (evohome systems) per HA instance. The instructions are intended for **evohome** systems, but should work with any TCC system available via the [Honeywell/Resideo TCC](https://international.mytotalconnectcomfort.com/Account/Login) website.
 
 If you have multiple **evohome** controllers (either via multiple accounts, or multiple locations, or simply multiple TCSs per location), then you can only have one of them available by the integration. Which TCS is defined by the `location_idx` parameter:
 ```yaml
@@ -13,12 +13,14 @@ evohome:
   location_idx: 3
 ```
 
-> NOTE: The high precision feature (temps measured to 0.01 C rather than 0.5 C) only works with `location_idx` 0.
+> _**NOTE:** The high precision feature (temps measured to 0.01 C rather than 0.5 C) only works with `location_idx` 0._
 
 ## How to Setup a Secondary evohome Integration
 
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
+
+> _**NOTE:** Every time you upgrade HA, you shoudl expect to upgrade the **custom_components** folder too._
 
 #### Step 0: Prerequisites...
 
@@ -26,7 +28,7 @@ Have HA up and running with a terminal (SSH) installed. Write down what version 
 
 Have the **evohome** integration setup/working OK, with a set `location_idx: 0` and a default `scan_interval:`.
 
-> I recommend you create a secondary account on the TCC website, and give it access to your other location. This is to minimise your chances of exceeding the rate limits for authentication at the TCC website via the `Grant Access` button.
+> _**TIP:** I recommend you create a secondary account on the TCC website, and give it access to your other location. This is to minimise your chances of exceeding the rate limits for authentication at the TCC website via the `Grant Access` button._
 
 
 #### Step 1: Start with a clean setup...
@@ -52,7 +54,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
 
 #### Step 2: Then copy across the relevant HA files...
 
-> You only need to do this step the one time.
+> _**NOTE:** You only need to do this step the one time._
 
 Copy the integration folder:
  - `cd /config/custom_components`
@@ -64,7 +66,7 @@ The above will require approx. 200 MB of disk space.
 
 #### Step 3: Create the custom component...
 
-> In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**).
+> _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**)._
 
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
  - `cd /config/custom_components/core`
