@@ -111,7 +111,7 @@ DOMAIN = "evohome_1"
 STORAGE_KEY = DOMAIN
 ```
 
-See: [update-evohome.sh](https://gist.github.com/zxdavb/d898e594091753d703c858c9accc59d2) for an example script (tested on HA OS **2023.12.1**).
+See: [update-evohome.sh](https://gist.github.com/Zynth-dev/86433ec6fd9e73c47ac0f63442cea56a) for an example script (tested on HA OS **2023.12.1**).
 
 #### Step 6: Finally, enable the new integration
 
