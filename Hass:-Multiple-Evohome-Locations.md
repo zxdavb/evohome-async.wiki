@@ -111,7 +111,7 @@ DOMAIN = "evohome_1"
 STORAGE_KEY = DOMAIN
 ```
 
-See: [this gist]( - See: https://gist.github.com/zxdavb/d898e594091753d703c858c9accc59d2) for an example script.
+See: [update-evohome.sh](https://gist.github.com/zxdavb/d898e594091753d703c858c9accc59d2) for an example script.
 
 #### Step 6: Finally, enable the new integration
 
