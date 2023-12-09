@@ -20,7 +20,7 @@ evohome:
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
 
-> _**NOTE:** Every time you upgrade HA, you shoudl expect to upgrade the **custom_components** folder too._
+> _**NOTE:** Every time you upgrade HA, you should expect to upgrade the **custom_components** folder too._
 
 #### Step 0: Prerequisites...
 
