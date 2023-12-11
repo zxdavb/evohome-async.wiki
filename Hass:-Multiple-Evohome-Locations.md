@@ -26,8 +26,6 @@ To work around this limitation, you must:
 
 Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running. You may want to upgrade to the latest version.
 
-> **NOTE:** Permissions will be an issue. If required, ensure you are running as root.
-
 Have the **evohome** integration setup/working OK, with a set `location_idx: 0` and a default `scan_interval:`.
 
 > _**TIP:** I recommend you create a secondary account on the TCC website, and give it access to your other location. This is to minimise your chances of exceeding the rate limits for authentication at the TCC website via the `Grant Access` button._
@@ -36,6 +34,8 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 #### Step 1: Start with a clean setup...
 
 The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. It is important to start afresh each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
+
+> **NOTE:** Permissions will be an issue. If required, ensure you are running as root.
 
 Go to the terminal, and change to the config directory, then:
  - `cd /config`
