@@ -10,7 +10,7 @@ If you have multiple **evohome** controllers (either via multiple accounts, or m
 evohome:
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
-  location_idx: 3
+  location_idx: 3  # location_idx is only required if non-zero
 ```
 
 > _**NOTE:** The high precision feature (temps measured to 0.01 C rather than 0.5 C) only works with `location_idx` 0._
@@ -117,23 +117,22 @@ See: [update-evohome.sh](https://gist.github.com/Zynth-dev/86433ec6fd9e73c47ac0f
 
 #### Step 6: Finally, enable the new integration
 
-Ensure you have set your `location_idx` correctly. Below, the two integrations do not share a common username/password (_but could_), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication (see below). 
+Ensure you have set your `location_idx` correctly (it defaults to `0`). Below, the two integrations do not share a common username/password (_but could_), as you're better off creating an account for each location on the TCC website, to avoid some API rate limits for authentication (see below). 
 
 Add the following to HA via **configuration.yaml**:
 
 ```yaml
-evohome:
+evohome:  # this account has multiple locations
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
   location_idx: 0
 
-evohome_1:
+evohome_1:  # this account has only one location
   username: !secret TCC_USERNAME_1  # recommended to use different account
   password: !secret TCC_PASSWORD_1
-  location_idx: 0
 ```
 
-The alternative is to use the one account, and leverage the multiple locations of that accountnt (i.e. `location_idx: 1`).
+The alternative is to use the one account, and leverage the multiple locations of that account (i.e. `location_idx: 1`).
 
 ## How to Grant Access to the TCC Location
 
