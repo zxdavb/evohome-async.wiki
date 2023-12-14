@@ -126,7 +126,7 @@ Add the following to HA via **configuration.yaml**:
 evohome:  
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
-  location_idx: 0
+  location_idx: 0  # value depends upon your configuration
 
 # this secondary account has only one location
 evohome_1: 
