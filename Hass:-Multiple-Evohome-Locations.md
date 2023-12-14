@@ -142,7 +142,7 @@ The alternative is to use the one account, and leverage the multiple locations o
  - go to: https://international.mytotalconnectcomfort.com/Account/Register
  - follow any remaining instructions
 
-#### Grant access to your Location
+#### Grant access to your Location via your original account
  - log onto the TCC website: https://international.mytotalconnectcomfort.com/Account/Login
  - click **Account**, then **Grant User Access**
  - enter the secondary email address you created, above, and select your secondary location, and click on **Submit**
