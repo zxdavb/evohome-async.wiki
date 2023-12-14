@@ -122,13 +122,15 @@ Ensure you have set your `location_idx` correctly (it defaults to `0`). Below, t
 Add the following to HA via **configuration.yaml**:
 
 ```yaml
-evohome:  # this account has multiple locations
+# this account has multiple locations
+evohome:  
   username: !secret TCC_USERNAME
   password: !secret TCC_PASSWORD
   location_idx: 0
 
-evohome_1:  # this account has only one location
-  username: !secret TCC_USERNAME_1  # recommended to use different account
+# this secondary account has only one location
+evohome_1: 
+  username: !secret TCC_USERNAME_1
   password: !secret TCC_PASSWORD_1
 ```
 
