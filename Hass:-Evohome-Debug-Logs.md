@@ -26,6 +26,6 @@ cat ~/.homeassistant/home-assistant.log | grep evohome
 2023-09-15 15:36:14.129 DEBUG (MainThread) [homeassistant.components.evohome] Schedule['Front Room'] = {'DailySchedules': [{'DayOfWeek': 0...
 ```
 
-Of particular use will be the lines with `Config =`, `Temperatures =` (is optional), and `Status =`.
+Of particular use will be the lines with `Config =`, `Temperatures =` (is optional), and `Status =`. I may also need `Schedule[...] =` too.
 
 > TIP: the JSON _does not_ include personally identifiable information, other than zone names, your time zone and ID numbers.
