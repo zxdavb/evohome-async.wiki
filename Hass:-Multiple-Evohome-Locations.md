@@ -70,6 +70,9 @@ The above will require approx. 200 MB of disk space.
 
 > _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**)._
 
+Confirm teh version of HA that you have:
+ - `cat /config/.HA_VERSION`
+
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
  - `cd /config/custom_components/core`
  - `git fetch --all`
