@@ -58,19 +58,17 @@ Ensure that there are no other **evohome** custom integrations left over from be
 
 > _**NOTE:** You only need to do this step the one time._
 
-Copy the integration folder (_if you have not done so before_):
+Copy the official integration folder (_if you have not done so before_):
  - `cd /config/custom_components`
- - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
+ - `git clone --filter=blob:none --no-checkout --depth 1 --sparse https://github.com/home-assistant/core`
  - `cd core`
  - `git sparse-checkout add homeassistant/components/evohome`
-
-The above will require approx. 200 MB of disk space.
 
 #### Step 3: Create the custom component...
 
 > _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**)._
 
-Confirm teh version of HA that you have:
+Confirm the version of HA that you have:
  - `cat /config/.HA_VERSION`
 
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
