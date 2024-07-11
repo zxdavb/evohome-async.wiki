@@ -66,7 +66,7 @@ Copy the official integration folder (_if you have not done so before_):
 
 #### Step 3: Create the custom component...
 
-> _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2023.8.2**)._
+> _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2024.7.2**)._
 
 Confirm the version of HA that you have:
  - `cat /config/.HA_VERSION`
@@ -74,7 +74,7 @@ Confirm the version of HA that you have:
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
  - `cd /config/custom_components/core`
  - `git fetch --all`
- - `git checkout 2023.8.2`
+ - `git checkout 2024.7.2`
 
 ... and copy it across to the custom components folder (you can repeat this with evohome_2, etc.):
  - `cd /config/custom_components`
