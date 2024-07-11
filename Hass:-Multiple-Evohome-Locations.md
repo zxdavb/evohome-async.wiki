@@ -24,7 +24,7 @@ To work around this limitation, you must:
 
 #### Step 0: Prerequisites...
 
-Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running. You may want to upgrade to the latest version.
+Have HA up and running with a terminal (SSH) installed. Write down what version of HA you're running (you may want to upgrade to the latest version first).
 
 Have the **evohome** integration setup/working OK, with a set `location_idx: 0` and a default `scan_interval:`.
 
