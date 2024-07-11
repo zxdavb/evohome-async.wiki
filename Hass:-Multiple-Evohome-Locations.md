@@ -58,7 +58,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
 
 > _**NOTE:** You only need to do this step the one time._
 
-Copy the integration folder:
+Copy the integration folder (_if you have not done so before_):
  - `cd /config/custom_components`
  - `git clone --filter=blob:none --sparse https://github.com/home-assistant/core`
  - `cd core`
