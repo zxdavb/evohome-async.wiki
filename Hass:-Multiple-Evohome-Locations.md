@@ -15,7 +15,7 @@ evohome:
 
 > _**NOTE:** The high precision feature (temps measured to 0.01 C rather than 0.5 C) only works with `location_idx` 0._
 
-## How to Setup a Secondary evohome Integration
+## How to Setup a Secondary Evohome Integration
 
 To work around this limitation, you must:
  - create a custom control for each additional TCS/controller, and _keep the copy up-to-date as you update HA_
