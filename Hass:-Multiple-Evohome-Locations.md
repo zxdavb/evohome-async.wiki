@@ -83,12 +83,13 @@ Now (and whenever you upgrade HA) you can checkout the specific version you need
  - `git fetch --tags`
  - `git checkout 2024.7.2`
 
-> _**NOTE:** Make sure you use teh tag in **`/config/.HA_VERSION`**._
+> _**NOTE:** Make sure you use the tag in **`/config/.HA_VERSION`**._
 
-... and copy it across to the custom components folder (you can repeat this with evohome_2, etc.):
+... and copy it across to the custom components folder (you can repeat this with **`evohome_2`**, etc.):
  - `cd /config/custom_components`
- - `rm -rf evohome_1`
  - `cp -r core/homeassistant/components/evohome evohome_1`
+
+> _**NOTE:** You will may a problem if **`evohome_1`** was not removed, before._
 
 
 #### Step 4: Then make the necessary changes...
