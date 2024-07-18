@@ -43,6 +43,8 @@ Go to the terminal, and change to the config directory, then:
  - `cd /config`
  - `mkdir -p custom_components`
 
+> **TIP:** If you get an error, `no such file or directory`, you have done something wrong.
+
 > The above will create the `custom_components` folder if required, and not complain it it already exists.
 
 Ensure that there are no other **evohome** custom integrations left over from before:
@@ -52,7 +54,7 @@ Ensure that there are no other **evohome** custom integrations left over from be
 ... if you do have any such folders, you should remove them (they contain only code, not data):
  - `rm -rf evohome_*`
 
-> Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
+> **NOTE:** Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
 
 
 #### Step 2: Then copy across the relevant HA files...
