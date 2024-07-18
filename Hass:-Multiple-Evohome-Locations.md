@@ -33,7 +33,9 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 
 #### Step 1: Start with a clean setup...
 
-The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. It is important to start afresh each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
+The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. 
+
+> **NOTE:** It is important to repeat this process each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
 
 > **NOTE:** Permissions will be an issue. If required, ensure you are running as root.
 
