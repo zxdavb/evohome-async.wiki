@@ -35,17 +35,17 @@ Have the **evohome** integration setup/working OK, with a set `location_idx: 0` 
 
 The intention here is to remove any **evohome** integrations in the `custom_components` folder that were left over from before. 
 
-> **NOTE:** It is important to repeat this process each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA.
+> _**NOTE:** It is important to repeat this process each time you upgrade HA, so that the **evohome** code is synchronous with your version of HA._
 
-> **NOTE:** Permissions will be an issue. If required, ensure you are running as root.
+> _**NOTE:** Permissions will be an issue. If required, ensure you are running as root._
 
 Go to the terminal, and change to the config directory, then:
  - `cd /config`
  - `mkdir -p custom_components`
 
-> **TIP:** If you get an error, `no such file or directory`, you have done something wrong.
+> _**TIP:** If you get an error, `no such file or directory`, you have done something wrong._
 
-> The above will create the **`custom_components`** folder if required, and not complain it it already exists.
+> _The above will create the **`custom_components`** folder if required, and not complain it it already exists._
 
 Ensure that there are no other **`evohome_*`** custom integrations left over from before:
  - `cd /config/custom_components`
@@ -54,7 +54,7 @@ Ensure that there are no other **`evohome_*`** custom integrations left over fro
 ... if you do have any such folders, you should remove them (they contain only code, not data):
  - `rm -rf evohome_*`
 
-> **NOTE:** Be careful to delete only the **`evohome`** folders, and not the folders that contain any other integrations.
+> _**NOTE:** Be careful to delete only the **`evohome`** folders, and not the folders that contain any other integrations._
 
 ... if you do have an older **`core`** repo (containing a copy of the official integration) left over from before, remove it too (it won't hurt if your remove it anyway):
  - `rm -rf core`
@@ -62,13 +62,13 @@ Ensure that there are no other **`evohome_*`** custom integrations left over fro
 
 #### Step 2: Then copy across the relevant HA files...
 
-> _**NOTE:** You only need to do this step the one time._
-
 Copy the official integration folder (_if you have not done so before_):
  - `cd /config/custom_components`
  - `git clone --filter=blob:none --no-checkout --depth 1 --sparse https://github.com/home-assistant/core`
  - `cd core`
  - `git sparse-checkout add homeassistant/components/evohome`
+
+> _**NOTE:** You only need to do this step the one time._
 
 #### Step 3: Create the custom component...
 
