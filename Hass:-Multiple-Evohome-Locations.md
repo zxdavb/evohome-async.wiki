@@ -56,7 +56,7 @@ Ensure that there are no other **`evohome_*`** custom integrations left over fro
 
 > _**NOTE:** Be careful to delete only the **`evohome`** folders, and not the folders that contain any other integrations._
 
-... if you do have an older **`core`** repo (containing a copy of the official integration) left over from before, remove it too (it won't hurt if your remove it anyway):
+... if you do have an older **`core`** repo (containing a copy of the official integration) left over from before, remove it too (it won't hurt if you remove it anyway):
  - `rm -rf core`
 
 
@@ -72,14 +72,14 @@ Copy the official integration folder (_if you have not done so before_):
 
 #### Step 3: Create the custom component...
 
-> _**NOTE:** In this step, you need to know the exact version of HA that you have (below, it is **2024.7.2**)._
+> _**NOTE:** In this step, you need to know the exact version of HA that you have._
 
-Confirm the version of HA that you have:
+Confirm the version of HA that you have (in this instance, it is **2024.7.2**):
  - `cat /config/.HA_VERSION`
 
 Now (and whenever you upgrade HA) you can checkout the specific version you need:
  - `cd /config/custom_components/core`
- - `git fetch --all`
+ - `git fetch --all --tags`
  - `git checkout 2024.7.2`
 
 ... and copy it across to the custom components folder (you can repeat this with evohome_2, etc.):
