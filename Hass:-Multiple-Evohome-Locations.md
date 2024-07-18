@@ -104,17 +104,10 @@ Make the necessary changes to get the integration working as a custom component:
 #### Step 5: Then check those changes...
 
 You can check the above via:
- - `cat manifest.json` | grep -v req
+ - `cat manifest.json | grep -E 'dom|ver'`
 ```json
-{
   "version": "0.0.1",
   "domain": "evohome_1",
-  "name": "Honeywell Total Connect Comfort (Europe)",
-  "codeowners": ["@zxdavb"],
-  "documentation": "https://www.home-assistant.io/integrations/evohome",
-  "iot_class": "cloud_polling",
-  "loggers": ["evohomeasync", "evohomeasync2"],
-}
 ```
 
  - `cat const.py | grep 'DOMAIN'`
