@@ -42,7 +42,7 @@ Go to the terminal, and change to the config directory, then:
  - `mkdir -p custom_components`
  - `cd custom_components`
 
-The above will create the `custom_components` folder if required, and not complain it it already exists.
+> The above will create the `custom_components` folder if required, and not complain it it already exists.
 
 Ensure that there are no other **evohome** custom integrations left over from before:
  - `cd /config/custom_components`
