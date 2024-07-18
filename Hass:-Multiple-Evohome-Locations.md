@@ -2,7 +2,7 @@ Home Assistant's (HA) integration for **Honeywell/Resideo Total Connection Comfo
 
 This wiki item describes a means to have multiple TCC TCSs (evohome systems) per HA instance. The instructions are intended for **evohome** systems, but should work with any TCC system available via the [Honeywell/Resideo TCC](https://international.mytotalconnectcomfort.com/Account/Login) website.
 
-> **Note:** If you use the technique described here to add a second **evohome** location, _do not_ submit an issue to HA if you have a problem.
+> _**Note:** If you use the technique described here to add a second **evohome** location, _do not_ submit an issue to HA if you have a problem._
 
 If you have multiple **evohome** controllers (either via multiple accounts, or multiple locations, or even multiple TCSs per location), then you can only have one of them available by the integration. Which TCS is defined by the `location_idx` parameter:
 ```yaml
@@ -59,7 +59,7 @@ Ensure that there are no other **`evohome_*`** custom integrations left over fro
 ... _if _you do have an older **`core`** repo (containing a copy of the official integration) left over from before, remove it too:
  - `rm -rf core`
 
-> _**Tip:** it won't hurt if you remove it anyway._
+> _**TIP:** it won't hurt if you remove it anyway._
 
 #### Step 2: Then copy across the relevant HA files...
 
