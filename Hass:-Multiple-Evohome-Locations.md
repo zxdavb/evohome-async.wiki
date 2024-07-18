@@ -42,7 +42,6 @@ The intention here is to remove any **evohome** integrations in the `custom_comp
 Go to the terminal, and change to the config directory, then:
  - `cd /config`
  - `mkdir -p custom_components`
- - `cd custom_components`
 
 > The above will create the `custom_components` folder if required, and not complain it it already exists.
 
