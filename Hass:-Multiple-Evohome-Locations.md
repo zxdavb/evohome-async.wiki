@@ -54,7 +54,7 @@ Ensure that there are no other **`evohome_*`** custom integrations left over fro
 ... if you do have any such folders, you should remove them (they contain only code, not data):
  - `rm -rf evohome_*`
 
-> **NOTE:** Be careful to delete only the **evohome** folders, and not the folders that contain any other integrations.
+> **NOTE:** Be careful to delete only the **`evohome`** folders, and not the folders that contain any other integrations.
 
 ... if you do have an older **`core`** repo left over from before, remove it too (it won't hurt if your remove it anyway):
  - `rm -rf core`
