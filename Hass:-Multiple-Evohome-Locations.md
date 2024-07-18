@@ -103,8 +103,8 @@ Make the necessary changes to get the integration working as a custom component:
 
 #### Step 5: Then check those changes...
 
-You can check the above via (notice how they beginning of each line):
- - `cat manifest.json`
+You can check the above via:
+ - `cat manifest.json` | grep -v req
 ```json
 {
   "version": "0.0.1",
@@ -114,17 +114,16 @@ You can check the above via (notice how they beginning of each line):
   "documentation": "https://www.home-assistant.io/integrations/evohome",
   "iot_class": "cloud_polling",
   "loggers": ["evohomeasync", "evohomeasync2"],
-  "requirements": ["evohome-async==0.3.15"]
 }
 ```
 
  - `cat const.py | grep 'DOMAIN'`
 ```python
-DOMAIN = "evohome_1"
-STORAGE_KEY = DOMAIN
+DOMAIN: Final = "evohome_1"
+STORAGE_KEY: Final = DOMAIN
 ```
 
-See: [update-evohome.sh](https://gist.github.com/Zynth-dev/86433ec6fd9e73c47ac0f63442cea56a) for an example script (tested on HA OS **2023.12.1**).
+See: [update-evohome.sh](https://gist.github.com/Zynth-dev/86433ec6fd9e73c47ac0f63442cea56a) for an example script (beware: was tested on HA OS **2023.12.1**).
 
 #### Step 6: Finally, enable the new integration
 
