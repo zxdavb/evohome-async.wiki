@@ -33,7 +33,7 @@ Of particular use will be the lines with `Config =`, `Temperatures =` (is option
 ### Active Faults
 It would be helpful if you looked for any 'Active fault' warnings like so:
 ```
-2024-08-01 22:15:50.524 WARNING (MainThread) [evohomeasync2:zone.py] Active fault: Zone(id='3432576'): TempZoneActuatorCommunicationLost, since 2022-03-02T15:56:01
-2024-08-01 22:15:50.524 WARNING (MainThread) [evohomeasync2:zone.py] Active fault: Zone(id='3432577'): TempZoneActuatorLowBattery, since 2022-03-02T04:50:20
+2024-08-01 22:15:50.524 WARNING (MainThread) [evohomeasync2] Active fault: Zone(id='3432576'): TempZoneActuatorCommunicationLost, since 2022-03-02T15:56:01
+2024-08-01 22:15:50.524 WARNING (MainThread) [evohomeasync2] Active fault: Zone(id='3432577'): TempZoneActuatorLowBattery, since 2022-03-02T04:50:20
 ```
 ... and included them in your submission.
