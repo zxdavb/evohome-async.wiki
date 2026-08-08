@@ -30,7 +30,7 @@ cat ~/.homeassistant/home-assistant.log | grep evohome
 
 Of particular use will be the lines with `Config =`, `Temperatures =` (is optional), and `Status =`. I may also need `Schedule[...] =` too.
 
-> **NOTE**: the JSON _does not_ include personally identifiable information, other than zone names, your time zone and ID numbers.
+> **_NOTE:_** The logged JSON _does not_ include any personally identifiable information, other than your time zone and ID numbers.
 
 ### Active Faults
 It would be helpful if you looked for any 'Active fault' warnings like so:
