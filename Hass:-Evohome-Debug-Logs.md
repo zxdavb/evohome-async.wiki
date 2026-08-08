@@ -1,9 +1,9 @@
-Integrating Honeywell's undocumented API into Home Assistant is not a trivial exercise (just look at the code) - issues may still occur, especially with edge cases.
+Integrating Honeywell's _undocumented_ API into Home Assistant is not a trivial exercise (just look at the code) - issues may still occur, especially with edge cases.
 
 To resolve your issue, I might ask to see your raw JSON - if you're willing to do that, then add the following to Home Assistant's **configuration.yaml**:
 ```yaml
 logger:
-  default: info  # turn off debug messages, generally...
+  # default: info  # turn off debug messages, generally...
   logs:
     homeassistant.components.evohome: debug
     homeassistant.components.evohome.climate: debug
@@ -37,3 +37,12 @@ It would be helpful if you looked for any 'Active fault' warnings like so:
 2024-08-01 22:15:50.524 WARNING (MainThread) [evohomeasync2] Active fault: Zone(id='3432577'): TempZoneActuatorLowBattery, since 2022-03-02T04:50:20
 ```
 ... and included them in your submission.
+
+Under certain cirumstances, we may need additional logging:
+```yaml
+logger:
+  logs:
+    _evohome: debug
+    evohomeasync: debug
+    evohomeasync2: debug
+```
