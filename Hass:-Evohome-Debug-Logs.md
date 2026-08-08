@@ -1,5 +1,7 @@
 Integrating Honeywell's _undocumented_ API into Home Assistant is not a trivial exercise (just look at the code) - issues may still occur, especially with edge cases.
 
+> **_NOTE:_**  The following logging should be anonymized (i.e. names, addresses removed), except for the ID numbers, which are not personally identifiable. Please consider not redacting the ID numbers, as it can make debugging more difficult. 
+
 To resolve your issue, I might ask to see your raw JSON - if you're willing to do that, then add the following to Home Assistant's **configuration.yaml**:
 ```yaml
 logger:
